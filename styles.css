@@ -1,0 +1,560 @@
+/* ---------------------------------- */
+/* 1. Reset y Variables Globales */
+/* ---------------------------------- */
+:root {
+    --color-primary: #5A8A3F;       /* Verde Aguacate Principal */
+    --color-secondary: #B38E5D;     /* Marrón/Crema del Hueso */
+    --color-text-dark: #2C3E50;     /* Gris Oscuro para texto y encabezados */
+    --color-background-light: #F7F7F7; /* Fondo suave */
+    --color-accent-light: #E8F5E9;   /* Verde muy claro para fondos de sección */
+    --color-white: #ffffff;
+    --font-heading: 'Pacifico', cursive;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--color-text-dark);
+    background-color: var(--color-white);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ---------------------------------- */
+/* 2. Tipografía y Encabezados */
+/* ---------------------------------- */
+h1, h2, h3 {
+    font-family: var(--font-body);
+    line-height: 1.2;
+    color: var(--color-text-dark);
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.logo-palta{
+    width: 55px;
+    height: 55px;
+    margin-right: 0; 
+}
+
+h1.logo a {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: var(--color-primary);
+    padding: 0;
+    margin-left: -35px;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-primary);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--color-secondary);
+}
+
+.subtitulo-small {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-secondary);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* ---------------------------------- */
+/* 3. Botones */
+/* ---------------------------------- */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.btn i {
+    margin-right: 8px;
+}
+
+.btn.primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border-color: var(--color-primary);
+    box-shadow: 0 4px 10px rgba(90, 138, 63, 0.4);
+}
+
+.btn.primary:hover {
+    background-color: #4A7734; /* Tono más oscuro de verde */
+    border-color: #4A7734;
+    box-shadow: 0 6px 15px rgba(90, 138, 63, 0.6);
+    transform: translateY(-2px);
+}
+
+.btn.secondary {
+    background-color: var(--color-white);
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn.secondary:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn.small {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+}
+
+.btn.large {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+}
+
+/* ---------------------------------- */
+/* 4. Layout General y Secciones */
+/* ---------------------------------- */
+.content-block {
+    padding: 60px 0;
+    background-color: var(--color-white);
+}
+
+/* ---------------------------------- */
+/* 5. Header y Navegación */
+/* ---------------------------------- */
+header {
+    background-color: var(--color-background-light);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: var(--color-text-dark);
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 5px 0;
+    border-bottom: 3px solid transparent;
+}
+
+.nav-links a:hover {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+/* ---------------------------------- */
+/* 6. Sección Hero */
+/* ---------------------------------- */
+.hero {
+    background-color: var(--color-accent-light);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 1600 800'%3E%3Cg stroke='%235a8a3f' stroke-width='2' stroke-opacity='0.15'%3E%3Cpath fill='%23E8F5E9' d='M-40 800C-40 680 79 460 380 460S790 680 1190 680s470-220 470-460'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: cover;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.titulo-principal {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.7);
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+    color: var(--color-text-dark);
+}
+
+.hero-actions {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; /* Para dispositivos móviles */
+}
+
+/* ---------------------------------- */
+/* 7. Bloques de Contenido (Introducción, Valores) */
+/* ---------------------------------- */
+.intro-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.intro-text, .intro-image {
+    flex: 1;
+}
+
+.intro-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para bloques invertidos (imagen a la izquierda) */
+.invertida {
+    background-color: var(--color-background-light);
+}
+
+.invertida .intro-content {
+    flex-direction: row-reverse;
+}
+
+
+/* ---------------------------------- */
+/* 8. Sección Productos */
+/* ---------------------------------- */
+.productos-section {
+    background-color: var(--color-white);
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.product-card {
+    background-color: var(--color-background-light);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 5px solid var(--color-primary);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-card h3 {
+    color: var(--color-primary);
+    margin: 15px 0 10px;
+}
+
+.icon-product {
+    font-size: 2.5rem;
+    color: var(--color-secondary);
+}
+
+/* ---------------------------------- */
+/* 9. Sección Delivery */
+/* ---------------------------------- */
+.delivery-section {
+    background-color: var(--color-accent-light);
+}
+
+.delivery-steps {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.step-card {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+    text-align: center;
+}
+
+.step-card i {
+    font-size: 3rem;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+.step-card h4 {
+    font-size: 1.25rem;
+    color: var(--color-text-dark);
+    margin-bottom: 5px;
+}
+
+/* ---------------------------------- */
+/* 10. Sección Contacto */
+/* ---------------------------------- */
+.contacto-section {
+    padding: 80px 0;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    text-align: center;
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    margin-right: 10px;
+}
+
+.contact-item p {
+    display: inline-block;
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.social-links {
+    margin-bottom: 30px;
+}
+
+.social-links a {
+    font-size: 1.8rem;
+    margin: 0 15px;
+    color: var(--color-text-dark);
+}
+
+.social-links a:hover {
+    color: var(--color-primary);
+}
+
+.eventos {
+    font-size: 1.1rem;
+    color: var(--color-secondary);
+    font-style: italic;
+    font-weight: 500;
+}
+
+/* ---------------------------------- */
+/* 11. Footer */
+/* ---------------------------------- */
+footer {
+    background-color: var(--color-text-dark);
+    color: var(--color-background-light);
+    padding: 30px 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.footer-cta {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer-cta h3 {
+    color: var(--color-white);
+    margin: 0;
+}
+
+.copy {
+    opacity: 0.8;
+}
+
+/* ---------------------------------- */
+/* 12. Media Queries (Responsividad) */
+/* ---------------------------------- */
+
+/* Tablet y Móviles grandes */
+@media (max-width: 992px) {
+    .nav-links {
+        margin-top: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .nav-links li {
+        margin: 5px 10px;
+    }
+
+    .intro-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .invertida .intro-content {
+        flex-direction: column; /* También se invierte a columna en móviles */
+    }
+
+    .intro-text {
+        order: 2;
+    }
+    
+    .intro-image {
+        order: 1;
+        max-width: 400px;
+    }
+    
+    .titulo-principal {
+        font-size: 2.8rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+    
+    .delivery-steps {
+        flex-direction: column;
+    }
+    
+    .step-card {
+        min-width: 100%;
+    }
+}
+
+/* Móviles */
+@media (max-width: 600px) {
+    .nav-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        padding: 10px 0 0;
+    }
+    
+    .nav-links li {
+        margin: 0 8px;
+    }
+
+    .titulo-principal {
+        font-size: 2.2rem;
+    }
+    
+    .hero-actions {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .footer-cta {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+.mt-20 { margin-top: 20px; }
+.mt-40 { margin-top: 40px; }
+.text-center { text-align: center; }
+
+/* ---------------------------------- */
+/* 13. ESTILOS AÑADIDOS PARA SECCIÓN INGREDIENTES/NUTRICIÓN */
+/* ---------------------------------- */
+
+/* Estilo para el contenedor de la tabla de nutrición (simula un card) */
+.nutricion-card {
+    /* Utiliza una clase existente de tu CSS: .intro-image es flex: 1 */
+    background-color: var(--color-background-light); /* Fondo Gris Claro */
+    padding: 30px;
+    border-radius: 15px;
+    /* Da un ligero desplazamiento hacia arriba en el diseño de escritorio */
+    align-self: flex-start; 
+}
+
+/* Estilo para las filas de la tabla de nutrición */
+.nutricion-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    line-height: 1.5;
+    /* Usa un color de la paleta para el separador */
+    border-bottom: 1px dashed var(--color-primary); 
+    color: var(--color-text-dark);
+}
+
+/* Estilo para la fila destacada (ej. Calorías) */
+.nutricion-destacada {
+    background-color: var(--color-accent-light); /* Fondo Verde Claro */
+    font-size: 1.15rem;
+    font-weight: 700;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-align: center;
+    color: var(--color-primary);
+}
+.nutricion-strong {
+    font-weight: 700;
+}
+
+.nutricion-row.no-border {
+    border-bottom: none;
+}
+
+/* Estilos para los iconos dentro del texto (para evitar el inline style) */
+.icon-primary {
+    color: var(--color-primary);
+    margin-right: 5px;
+}
+
+.icon-secondary {
+    color: var(--color-secondary);
+    margin-right: 5px;
+}
